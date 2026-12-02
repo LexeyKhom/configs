@@ -5,7 +5,6 @@ return {
     "DapContinue",
   },
   dependencies = {
-    "nvim-treesitter/nvim-treesitter",
     { "theHamsta/nvim-dap-virtual-text", opts = {} },
     {
       "igorlfs/nvim-dap-view",

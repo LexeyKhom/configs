@@ -1,9 +1,6 @@
 return {
   "HiPhish/rainbow-delimiters.nvim",
   event = { "BufReadPost", "InsertEnter" },
-  dependencies = {
-    "nvim-treesitter/nvim-treesitter",
-  },
   opts = function()
     local rainbow_delimiters = require "rainbow-delimiters"
     return {
